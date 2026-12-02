@@ -1,1 +1,2 @@
-
+Console.WriteLine("Salom, Dunyo!");
+Console.WriteLine("Men C# o'rganyapman.");
