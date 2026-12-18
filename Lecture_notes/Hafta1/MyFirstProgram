@@ -1,0 +1,17 @@
+using System;
+					
+public class Program
+{
+	public static void Main()
+	{
+		Console.WriteLine("Ismim:Azizbek");
+		Console.WriteLine("Familiyam:Nurbekov");
+		Console.WriteLine("Guruhim:862-26");
+		
+		Console.Write("Ismingizni kiriting: ");
+		string ism=Console.ReadLine();
+		
+		Console.WriteLine("Salom,"+ism);
+	}
+}	
+	
