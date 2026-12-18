@@ -1,0 +1,35 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // 1-topshiriq
+        string ism = "Azizbek";
+        string familiya = "Nurbekov";
+        int yosh = 18;
+        string fakultet = "Amaliy matematika";
+
+        Console.WriteLine("Ism: " + ism);
+        Console.WriteLine("Familiya: " + familiya);
+        Console.WriteLine("Yosh: " + yosh);
+        Console.WriteLine("Fakultet: " + fakultet);
+
+        // 2-topshiriq
+        const string GURUH = "862-26";
+        Console.WriteLine("Guruh: " + GURUH);
+
+        // 3-topshiriq
+        // Bu bir qatorli izoh
+
+        /* Bu ko'p qatorli
+           izoh hisoblanadi */
+
+        // 4-topshiriq: Noto'g'ri identifikatorlar
+        // int 2ism;
+        // int my-name;
+        // int my name;
+        // int class;
+        // int @;
+    }
+}
