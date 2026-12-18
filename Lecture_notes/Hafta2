@@ -1,5 +1,0 @@
-int yosh = 17;
-string ism = "Azizbek";
-Console.WriteLine(ism + " yosh: " + yosh);
-yosh = 18;  // qiymat yangilandi
-Console.WriteLine(yosh);
